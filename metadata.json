@@ -1,0 +1,6 @@
+{
+  "name": "PARA",
+  "description": "Personal finance and debt management app (প্যারা) with accurate poisha-based calculations, people ledgers, calculator, leaf reports, reminders, and offline backup. Developed by Inaya's Home Software.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
